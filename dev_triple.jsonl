@@ -1,0 +1,50 @@
+{"triple_id": "V00001", "subject": "sun", "predicate": "rises in", "object": "the east", "salience": 1}
+{"triple_id": "V00002", "subject": "earth", "predicate": "revolves around", "object": "the sun", "salience": 1}
+{"triple_id": "V00003", "subject": "moon", "predicate": "orbits around", "object": "earth", "salience": 1}
+{"triple_id": "V00004", "subject": "plants", "predicate": "make food by", "object": "photosynthesis", "salience": 1}
+{"triple_id": "V00005", "subject": "humans", "predicate": "breathe", "object": "oxygen", "salience": 1}
+{"triple_id": "V00006", "subject": "water", "predicate": "boils at", "object": "100 degrees Celsius", "salience": 1}
+{"triple_id": "V00007", "subject": "ice", "predicate": "melts at", "object": "0 degrees Celsius", "salience": 1}
+{"triple_id": "V00008", "subject": "trees", "predicate": "absorb", "object": "carbon dioxide", "salience": 1}
+{"triple_id": "V00009", "subject": "fire", "predicate": "needs", "object": "oxygen to burn", "salience": 1}
+{"triple_id": "V00010", "subject": "wind", "predicate": "is caused by", "object": "air pressure differences", "salience": 1}
+{"triple_id": "V00011", "subject": "mountains", "predicate": "are formed by", "object": "tectonic movements", "salience": 1}
+{"triple_id": "V00012", "subject": "rain", "predicate": "forms from", "object": "condensation of water vapor", "salience": 1}
+{"triple_id": "V00013", "subject": "computers", "predicate": "process", "object": "data", "salience": 1}
+{"triple_id": "V00014", "subject": "CPU", "predicate": "is called", "object": "the brain of the computer", "salience": 1}
+{"triple_id": "V00015", "subject": "internet", "predicate": "connects", "object": "computers globally", "salience": 1}
+{"triple_id": "V00016", "subject": "robots", "predicate": "can perform", "object": "automated tasks", "salience": 1}
+{"triple_id": "V00017", "subject": "electricity", "predicate": "flows through", "object": "conductors", "salience": 1}
+{"triple_id": "V00018", "subject": "doctors", "predicate": "treat", "object": "patients", "salience": 1}
+{"triple_id": "V00019", "subject": "farmers", "predicate": "grow", "object": "crops", "salience": 1}
+{"triple_id": "V00020", "subject": "teachers", "predicate": "teach", "object": "students", "salience": 1}
+{"triple_id": "V00021", "subject": "programmers", "predicate": "write", "object": "code", "salience": 1}
+{"triple_id": "V00022", "subject": "books", "predicate": "contain", "object": "knowledge", "salience": 1}
+{"triple_id": "V00023", "subject": "flowers", "predicate": "bloom in", "object": "spring", "salience": 1}
+{"triple_id": "V00024", "subject": "stars", "predicate": "shine at", "object": "night", "salience": 1}
+{"triple_id": "V00025", "subject": "earth", "predicate": "has", "object": "one moon", "salience": 1}
+{"triple_id": "V00026", "subject": "chair", "predicate": "is made of", "object": "wood", "salience": 0}
+{"triple_id": "V00027", "subject": "pen", "predicate": "is used for", "object": "writing", "salience": 0}
+{"triple_id": "V00028", "subject": "cup", "predicate": "holds", "object": "liquid", "salience": 0}
+{"triple_id": "V00029", "subject": "table", "predicate": "has", "object": "four legs", "salience": 0}
+{"triple_id": "V00030", "subject": "shirt", "predicate": "is made of", "object": "cloth", "salience": 0}
+{"triple_id": "V00031", "subject": "clock", "predicate": "shows", "object": "time", "salience": 0}
+{"triple_id": "V00032", "subject": "bag", "predicate": "is used to carry", "object": "books", "salience": 0}
+{"triple_id": "V00033", "subject": "mirror", "predicate": "reflects", "object": "light", "salience": 0}
+{"triple_id": "V00034", "subject": "pillow", "predicate": "is used for", "object": "sleeping", "salience": 0}
+{"triple_id": "V00035", "subject": "fan", "predicate": "circulates", "object": "air", "salience": 0}
+{"triple_id": "V00036", "subject": "bottle", "predicate": "contains", "object": "water", "salience": 0}
+{"triple_id": "V00037", "subject": "shoes", "predicate": "protect", "object": "feet", "salience": 0}
+{"triple_id": "V00038", "subject": "hat", "predicate": "covers", "object": "head", "salience": 0}
+{"triple_id": "V00039", "subject": "door", "predicate": "opens into", "object": "a room", "salience": 0}
+{"triple_id": "V00040", "subject": "window", "predicate": "lets in", "object": "light", "salience": 0}
+{"triple_id": "V00041", "subject": "road", "predicate": "is used by", "object": "vehicles", "salience": 0}
+{"triple_id": "V00042", "subject": "umbrella", "predicate": "protects from", "object": "rain", "salience": 0}
+{"triple_id": "V00043", "subject": "plate", "predicate": "holds", "object": "food", "salience": 0}
+{"triple_id": "V00044", "subject": "lamp", "predicate": "provides", "object": "light", "salience": 0}
+{"triple_id": "V00045", "subject": "pencil", "predicate": "is used for", "object": "drawing", "salience": 0}
+{"triple_id": "V00046", "subject": "ball", "predicate": "is used in", "object": "sports", "salience": 0}
+{"triple_id": "V00047", "subject": "bucket", "predicate": "holds", "object": "water", "salience": 0}
+{"triple_id": "V00048", "subject": "spoon", "predicate": "is used to eat", "object": "food", "salience": 0}
+{"triple_id": "V00049", "subject": "glass", "predicate": "is used for", "object": "drinking", "salience": 0}
+{"triple_id": "V00050", "subject": "curtain", "predicate": "covers", "object": "windows", "salience": 0}

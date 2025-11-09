@@ -1,0 +1,20 @@
+{"triple_id": "TE00001", "subject": "cars", "predicate": "require", "object": "gasoline", "label": 1}
+{"triple_id": "TE00002", "subject": "birds", "predicate": "have", "object": "feathers", "label": 1}
+{"triple_id": "TE00003", "subject": "phones", "predicate": "are", "object": "communication devices", "label": 1}
+{"triple_id": "TE00004", "subject": "leaves", "predicate": "produce", "object": "oxygen", "label": 1}
+{"triple_id": "TE00005", "subject": "computers", "predicate": "run", "object": "software", "label": 1}
+{"triple_id": "TE00006", "subject": "fish", "predicate": "live in", "object": "water", "label": 1}
+{"triple_id": "TE00007", "subject": "trees", "predicate": "provide", "object": "shade", "label": 1}
+{"triple_id": "TE00008", "subject": "bicycles", "predicate": "are powered by", "object": "pedaling", "label": 1}
+{"triple_id": "TE00009", "subject": "stars", "predicate": "emit", "object": "light", "label": 1}
+{"triple_id": "TE00010", "subject": "rivers", "predicate": "flow into", "object": "oceans", "label": 1}
+{"triple_id": "TE00011", "subject": "cars", "predicate": "require", "object": "feathers", "label": 0}
+{"triple_id": "TE00012", "subject": "birds", "predicate": "live in", "object": "computers", "label": 0}
+{"triple_id": "TE00013", "subject": "phones", "predicate": "produce", "object": "oxygen", "label": 0}
+{"triple_id": "TE00014", "subject": "trees", "predicate": "are powered by", "object": "batteries", "label": 0}
+{"triple_id": "TE00015", "subject": "fish", "predicate": "run", "object": "software", "label": 0}
+{"triple_id": "TE00016", "subject": "mountains", "predicate": "bloom in", "object": "spring", "label": 0}
+{"triple_id": "TE00017", "subject": "flowers", "predicate": "flow into", "object": "oceans", "label": 0}
+{"triple_id": "TE00018", "subject": "volcanoes", "predicate": "cover", "object": "70% of Earth's surface", "label": 0}
+{"triple_id": "TE00019", "subject": "rivers", "predicate": "emit", "object": "light", "label": 0}
+{"triple_id": "TE00020", "subject": "deserts", "predicate": "are powered by", "object": "pedaling", "label": 0}
